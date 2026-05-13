@@ -1,0 +1,58 @@
+digraph "qpolicy_q4_L1.qir" {
+  rankdir=TB;
+  graph [fontname=monospace, compound=true];
+  node  [shape=box, fontname=monospace, fontsize=10];
+  edge  [fontname=monospace, fontsize=9];
+  subgraph "cluster_0" {
+    label="@__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0"; style=rounded; color="#888";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__entry" [label="entry:\l%6 = call %Array* @__quantum__rt__qubit_allocate_array(i64 4)\l%7 = alloca [4 x i64], align 8\l%8 = bitcast [4 x i64]* %7 to i64*\lstore i64 0, i64* %8, align 8\l%9 = getelementptr [4 x i64], [4 x i64]* %7, i32 0, i32 1\lstore i64 1, i64* %9, align 8\l%10 = getelementptr [4 x i64], [4 x i64]* %7, i32 0, i32 2\lstore i64 2, i64* %10, align 8\l%11 = getelementptr [4 x i64], [4 x i64]* %7, i32 0, i32 3\lstore i64 0, i64* %11, align 8\l... (+44 more)\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__43" [label="43:\lcall void @__quantum__qis__rx(double %41, %Qubit* %25)\lbr label %48\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__44" [label="44:\l%45 = icmp eq i64 %39, 1\lbr i1 %45, label %46, label %47\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__46" [label="46:\lcall void @__quantum__qis__ry(double %41, %Qubit* %25)\lbr label %48\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__47" [label="47:\lcall void @__quantum__qis__rz(double %41, %Qubit* %25)\lbr label %48\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__48" [label="48:\l%49 = getelementptr [4 x i64], [4 x i64]* %7, i32 0, i32 1\l%50 = load i64, i64* %49, align 8\l%51 = getelementptr [4 x double], [4 x double]* %12, i32 0, i32 1\l%52 = load double, double* %51, align 8\l%53 = icmp eq i64 %50, 0\lbr i1 %53, label %54, label %55\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__54" [label="54:\lcall void @__quantum__qis__rx(double %52, %Qubit* %29)\lbr label %59\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__55" [label="55:\l%56 = icmp eq i64 %50, 1\lbr i1 %56, label %57, label %58\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__57" [label="57:\lcall void @__quantum__qis__ry(double %52, %Qubit* %29)\lbr label %59\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__58" [label="58:\lcall void @__quantum__qis__rz(double %52, %Qubit* %29)\lbr label %59\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__59" [label="59:\l%60 = getelementptr [4 x i64], [4 x i64]* %7, i32 0, i32 2\l%61 = load i64, i64* %60, align 8\l%62 = getelementptr [4 x double], [4 x double]* %12, i32 0, i32 2\l%63 = load double, double* %62, align 8\l%64 = icmp eq i64 %61, 0\lbr i1 %64, label %65, label %66\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__65" [label="65:\lcall void @__quantum__qis__rx(double %63, %Qubit* %33)\lbr label %70\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__66" [label="66:\l%67 = icmp eq i64 %61, 1\lbr i1 %67, label %68, label %69\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__68" [label="68:\lcall void @__quantum__qis__ry(double %63, %Qubit* %33)\lbr label %70\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__69" [label="69:\lcall void @__quantum__qis__rz(double %63, %Qubit* %33)\lbr label %70\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__70" [label="70:\l%71 = getelementptr [4 x i64], [4 x i64]* %7, i32 0, i32 3\l%72 = load i64, i64* %71, align 8\l%73 = getelementptr [4 x double], [4 x double]* %12, i32 0, i32 3\l%74 = load double, double* %73, align 8\l%75 = icmp eq i64 %72, 0\lbr i1 %75, label %76, label %77\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__76" [label="76:\lcall void @__quantum__qis__rx(double %74, %Qubit* %37)\lbr label %81\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__77" [label="77:\l%78 = icmp eq i64 %72, 1\lbr i1 %78, label %79, label %80\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__79" [label="79:\lcall void @__quantum__qis__ry(double %74, %Qubit* %37)\lbr label %81\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__80" [label="80:\lcall void @__quantum__qis__rz(double %74, %Qubit* %37)\lbr label %81\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__81" [label="81:\l%82 = bitcast %Qubit* %25 to i8*\l%83 = bitcast %Qubit* %29 to i8*\lcall void (i64, i64, i64, i64, i8*, ...) @generalizedInvokeWithRotationsControls\l%84 = bitcast %Qubit* %29 to i8*\l%85 = bitcast %Qubit* %33 to i8*\lcall void (i64, i64, i64, i64, i8*, ...) @generalizedInvokeWithRotationsControls\l%86 = bitcast %Qubit* %33 to i8*\l%87 = bitcast %Qubit* %37 to i8*\lcall void (i64, i64, i64, i64, i8*, ...) @generalizedInvokeWithRotationsControls\lcall void @__quantum__rt__qubit_release_array(%Array* %6)\l... (+1 more)\l"];
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__entry" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__43";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__entry" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__44";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__43" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__48";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__44" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__46";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__44" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__47";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__46" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__48";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__47" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__48";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__48" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__54";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__48" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__55";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__54" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__59";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__55" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__57";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__55" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__58";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__57" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__59";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__58" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__59";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__59" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__65";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__59" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__66";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__65" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__70";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__66" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__68";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__66" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__69";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__68" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__70";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__69" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__70";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__70" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__76";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__70" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__77";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__76" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__81";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__77" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__79";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__77" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__80";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__79" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__81";
+    "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__80" -> "__nvqpp__mlirgen__qpolicy..0x7f3f6efa16d0__81";
+  }
+}

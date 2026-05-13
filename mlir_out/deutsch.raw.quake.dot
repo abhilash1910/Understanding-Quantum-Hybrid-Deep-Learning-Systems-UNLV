@@ -1,0 +1,18 @@
+digraph "deutsch.raw" {
+  rankdir=TB;
+  graph [fontname=monospace, compound=true];
+  node  [shape=box, fontname=monospace, fontsize=10];
+  edge  [fontname=monospace, fontsize=9];
+  subgraph "cluster_0" {
+    label="@__nvqpp__mlirgen__deutsch..0x7f2f73778e90"; style=rounded; color="#888";
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__entry" [label="entry:\l%c1_i64 = arith.constant 1 : i64\l%0 = quake.alloca !quake.ref\l%1 = quake.alloca !quake.ref\lquake.x %1 : (!quake.ref) -> ()\lquake.h %0 : (!quake.ref) -> ()\lquake.h %1 : (!quake.ref) -> ()\l%2 = cc.stdvec_data %arg0 : (!cc.stdvec<i64>) -> !cc.ptr<!cc.array<i64 x ?>>\l%3 = cc.cast %2 : (!cc.ptr<!cc.array<i64 x ?>>) -> !cc.ptr<i64>\l%4 = cc.load %3 : !cc.ptr<i64>\l%5 = arith.cmpi eq, %4, %c1_i64 : i64\l... (+4 more)\l"];
+  }
+  subgraph "cluster_1" {
+    label="@hybridLaunchKernel"; style=rounded; color="#888";
+    "hybridLaunchKernel__entry" [label="entry:\lfunc.func private @cudaqRegisterArgsCreator(!cc.ptr<i8>, !cc.ptr<i8>)\lllvm.func @cudaqRegisterLambdaName(!llvm.ptr<i8>, !llvm.ptr<i8>) attributes {sym\lfunc.func private @__cudaq_registerLinkableKernel(!cc.ptr<i8>, !cc.ptr<i8>, !cc.\lfunc.func private @__cudaq_getLinkableKernelKey(!cc.ptr<i8>) -> i64\lfunc.func private @cudaqRegisterKernelName(!cc.ptr<i8>)\lfunc.func private @malloc(i64) -> !cc.ptr<i8>\lfunc.func private @free(!cc.ptr<i8>)\lfunc.func private @__nvqpp_initializer_list_to_vector_bool(!cc.ptr<none>, !cc.pt\l"];
+  }
+  subgraph "cluster_2" {
+    label="@__nvqpp_vector_bool_to_initializer_list"; style=rounded; color="#888";
+    "__nvqpp_vector_bool_to_initializer_list__entry" [label="entry:\lfunc.func private @__nvqpp_vector_bool_free_temporary_initlists(!cc.ptr<i8>)\lfunc.func private @llvm.memcpy.p0i8.p0i8.i64(!cc.ptr<i8>, !cc.ptr<i8>, i64, i1)\lfunc.func private @llvm.memset.p0i8.i64(!cc.ptr<i8>, i8, i64, i1)\lfunc.func private @_ZNK5cudaq10pauli_word11_nvqpp_dataEv(!cc.ptr<i8>) -> !cc.ptr\lfunc.func private @__nvqpp_getStringData(!cc.ptr<i8>) -> !cc.ptr<i8>\lfunc.func private @__nvqpp_getStringSize(!cc.ptr<i8>) -> i64\lfunc.func private @_ZNK5cudaq10pauli_word11_nvqpp_sizeEv(!cc.ptr<i8>) -> i64\lfunc.func private @__nvqpp_cleanup_arrays()\l"];
+  }
+}

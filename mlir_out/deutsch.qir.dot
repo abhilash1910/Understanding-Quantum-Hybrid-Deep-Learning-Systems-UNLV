@@ -1,0 +1,20 @@
+digraph "deutsch.qir" {
+  rankdir=TB;
+  graph [fontname=monospace, compound=true];
+  node  [shape=box, fontname=monospace, fontsize=10];
+  edge  [fontname=monospace, fontsize=9];
+  subgraph "cluster_0" {
+    label="@__nvqpp__mlirgen__deutsch..0x7f2f73778e90"; style=rounded; color="#888";
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__entry" [label="entry:\l%2 = call %Array* @__quantum__rt__qubit_allocate_array(i64 2)\l%3 = alloca [2 x i64], align 8\l%4 = bitcast [2 x i64]* %3 to i64*\lstore i64 0, i64* %4, align 8\l%5 = getelementptr [2 x i64], [2 x i64]* %3, i32 0, i32 1\lstore i64 1, i64* %5, align 8\l%6 = call %Qubit** @__quantum__rt__array_get_element_ptr_1d(%Array* %2, i64 0)\l%7 = load %Qubit*, %Qubit** %6, align 8\l%8 = call %Qubit** @__quantum__rt__array_get_element_ptr_1d(%Array* %2, i64 1)\l%9 = load %Qubit*, %Qubit** %8, align 8\l... (+7 more)\l"];
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__13" [label="13:\l%14 = bitcast %Qubit* %7 to i8*\l%15 = bitcast %Qubit* %9 to i8*\lcall void (i64, i64, i64, i64, i8*, ...) @generalizedInvokeWithRotationsControls\lcall void @__quantum__qis__x(%Qubit* %9)\lbr label %16\l"];
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__16" [label="16:\l%17 = getelementptr [2 x i64], [2 x i64]* %3, i32 0, i32 1\l%18 = load i64, i64* %17, align 8\l%19 = icmp eq i64 %18, 1\lbr i1 %19, label %20, label %23\l"];
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__20" [label="20:\l%21 = bitcast %Qubit* %7 to i8*\l%22 = bitcast %Qubit* %9 to i8*\lcall void (i64, i64, i64, i64, i8*, ...) @generalizedInvokeWithRotationsControls\lbr label %23\l"];
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__23" [label="23:\lcall void @__quantum__qis__h(%Qubit* %7)\l%24 = call %Result* @__quantum__qis__mz(%Qubit* %7)\lcall void @__quantum__rt__qubit_release_array(%Array* %2)\lret void\l"];
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__entry" -> "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__13";
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__entry" -> "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__16";
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__13" -> "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__16";
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__16" -> "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__20";
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__16" -> "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__23";
+    "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__20" -> "__nvqpp__mlirgen__deutsch..0x7f2f73778e90__23";
+  }
+}
